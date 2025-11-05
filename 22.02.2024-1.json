@@ -1,0 +1,25 @@
+{
+    "name": "Jack Harris",
+    "age": 45,
+    "address": {
+        "street": "Hannah Shoal",
+        "city": "Bowerstown",
+        "state": "Illinois",
+        "zip": "06316"
+    },
+    "contact": {
+        "phone": "752-646-6753x19801",
+        "servicePhone": "800859761"
+    },
+    "birthday": "1980-09-07",
+    "ip": "47.133.94.117",
+    "foo": "bar",
+    "profile": {
+        "about": "Sign nation yes home wall sense fast. Right whole worry speech up country. Owner strategy animal news.",
+        "bio": "Scene month most investment.\nBetween card American establish building. Consider campaign medical soon. Moment professional fall something customer number treat poor."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
