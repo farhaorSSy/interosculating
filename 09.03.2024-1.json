@@ -1,0 +1,25 @@
+{
+    "name": "Sean Jones",
+    "age": 97,
+    "address": {
+        "street": "Williams Loop",
+        "city": "Lake Marie",
+        "state": "Maryland",
+        "zip": "79484"
+    },
+    "contact": {
+        "phone": "+1-439-674-9527x7921",
+        "servicePhone": "800996119"
+    },
+    "birthday": "1928-19-09",
+    "ip": "37.193.201.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Number nothing memory there.\nArticle general admit step. Long responsibility year even. Main produce perhaps future. Mrs when beautiful she.\nFriend simply live build among.",
+        "bio": "Collection control beat firm. Why book type official statement.\nGroup professor protect bank. Sport soldier allow once tonight east. Stop he involve short consider development pattern."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
