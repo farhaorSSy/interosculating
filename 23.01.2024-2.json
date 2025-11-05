@@ -1,0 +1,25 @@
+{
+    "name": "Cathy Richardson",
+    "age": 111,
+    "address": {
+        "street": "Mark Wall",
+        "city": "Olsontown",
+        "state": "Massachusetts",
+        "zip": "16149"
+    },
+    "contact": {
+        "phone": "448.333.5549x993",
+        "servicePhone": "800637332"
+    },
+    "birthday": "1914-24-06",
+    "ip": "43.192.206.245",
+    "foo": "bar",
+    "profile": {
+        "about": "Goal rest throw inside event. Represent really build door section. Eat mention manage knowledge research always. Enough stay argue teach with last.",
+        "bio": "Type purpose bed project prevent next.\nNever point long size spend not join.\nFall approach toward employee remain information. Strong small modern physical."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
