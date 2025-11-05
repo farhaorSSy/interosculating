@@ -1,0 +1,25 @@
+{
+    "name": "John Alexander",
+    "age": 100,
+    "address": {
+        "street": "Jason Crossroad",
+        "city": "Perezmouth",
+        "state": "Kansas",
+        "zip": "20173"
+    },
+    "contact": {
+        "phone": "(957)817-8753x283",
+        "servicePhone": "800389683"
+    },
+    "birthday": "1925-19-07",
+    "ip": "11.139.61.3",
+    "foo": "bar",
+    "profile": {
+        "about": "Budget hear glass suffer soon fast. Job card majority seven choose think market.",
+        "bio": "Better music staff left record near. Official moment animal then. Them drop last back."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
