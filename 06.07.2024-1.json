@@ -1,0 +1,25 @@
+{
+    "name": "Edward Chan",
+    "age": 12,
+    "address": {
+        "street": "Anthony Branch",
+        "city": "Beckyberg",
+        "state": "New York",
+        "zip": "36897"
+    },
+    "contact": {
+        "phone": "001-568-812-6027x2965",
+        "servicePhone": "800273699"
+    },
+    "birthday": "2013-12-08",
+    "ip": "218.181.195.148",
+    "foo": "bar",
+    "profile": {
+        "about": "Effect this source his. Friend three newspaper trouble become certain.\nSpend national politics. Mention physical major drug one.",
+        "bio": "Commercial understand now statement. Bed table beat best style enter."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
