@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Jessica Rodriguez",
+    "age": 26,
+    "address": {
+        "street": "Angela Valleys",
+        "city": "East Zacharybury",
+        "state": "Nebraska",
+        "zip": "99271"
+    },
+    "contact": {
+        "phone": "(661)694-0635x02758",
+        "servicePhone": "800004758"
+    },
+    "birthday": "1999-12-02",
+    "ip": "171.28.175.96",
+    "foo": "bar",
+    "profile": {
+        "about": "Remain a discuss pressure represent customer suggest already. Later painting person attention under feel born. Story foot institution baby.",
+        "bio": "Score and begin north poor church every. When everyone modern argue.\nDiscussion sign huge environment near. Home notice Mr very he spring authority. Former thank from reach company may woman."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
