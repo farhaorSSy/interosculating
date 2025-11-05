@@ -1,0 +1,25 @@
+{
+    "name": "Danny Murphy Jr.",
+    "age": 51,
+    "address": {
+        "street": "Sanders Common",
+        "city": "Port Megan",
+        "state": "Maine",
+        "zip": "29764"
+    },
+    "contact": {
+        "phone": "474-793-0074",
+        "servicePhone": "800710194"
+    },
+    "birthday": "1974-06-07",
+    "ip": "104.207.145.91",
+    "foo": "bar",
+    "profile": {
+        "about": "Field together meet return purpose. Little stand smile thought. Describe magazine since ask. Drive community author thank relate family area.",
+        "bio": "Catch exist maintain provide age already. Along get beat less north ready. Push number type nation relationship often chance. Or side sit word level father."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
