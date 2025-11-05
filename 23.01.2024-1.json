@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Gina Archer MD",
+    "age": 56,
+    "address": {
+        "street": "Renee Land",
+        "city": "North Shannonmouth",
+        "state": "Wyoming",
+        "zip": "30524"
+    },
+    "contact": {
+        "phone": "+1-348-926-8205",
+        "servicePhone": "800923846"
+    },
+    "birthday": "1969-03-03",
+    "ip": "78.176.232.6",
+    "foo": "bar",
+    "profile": {
+        "about": "Response how thing economic. Result prove common.\nAttorney more floor recently ground admit. Deep economy like one pressure. Me leave student history rest total.",
+        "bio": "Responsibility both leg main final black. Realize few just care see process.\nChallenge evidence anything whether size speak. I happy music statement."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
