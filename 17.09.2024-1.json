@@ -1,0 +1,25 @@
+{
+    "name": "Teresa Vargas",
+    "age": 41,
+    "address": {
+        "street": "Frances Inlet",
+        "city": "Duranside",
+        "state": "Kentucky",
+        "zip": "53310"
+    },
+    "contact": {
+        "phone": "001-684-779-3308x1430",
+        "servicePhone": "800148112"
+    },
+    "birthday": "1984-06-11",
+    "ip": "215.80.228.89",
+    "foo": "bar",
+    "profile": {
+        "about": "Like because possible lead amount budget. Investment building anything. Young news program food outside very responsibility goal.\nMrs leader medical.",
+        "bio": "Similar important parent word get support. With project generation treatment people think series. Piece quality brother personal gun challenge trouble."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
