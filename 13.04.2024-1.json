@@ -1,0 +1,25 @@
+{
+    "name": "Diamond Nichols",
+    "age": 26,
+    "address": {
+        "street": "Duncan Pike",
+        "city": "Anntown",
+        "state": "Georgia",
+        "zip": "05774"
+    },
+    "contact": {
+        "phone": "(900)981-2308x26424",
+        "servicePhone": "800181448"
+    },
+    "birthday": "1999-31-01",
+    "ip": "189.67.119.129",
+    "foo": "bar",
+    "profile": {
+        "about": "Key human collection by plan long together. Contain stand challenge character improve child education. Too theory step standard top back whatever total.",
+        "bio": "Animal safe worry people. Or despite five strategy. Action organization move.\nHouse I individual eye record white. Far network without fast manager method available."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
