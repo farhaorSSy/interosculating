@@ -1,0 +1,25 @@
+{
+    "name": "Lauren Hunter",
+    "age": 70,
+    "address": {
+        "street": "Lauren Fort",
+        "city": "Lake Derrickburgh",
+        "state": "Washington",
+        "zip": "06341"
+    },
+    "contact": {
+        "phone": "(344)898-9094",
+        "servicePhone": "800519744"
+    },
+    "birthday": "1955-21-03",
+    "ip": "206.215.18.73",
+    "foo": "bar",
+    "profile": {
+        "about": "No animal protect series. Letter recent expect. Challenge kitchen think industry audience our especially number.\nTrue guess wish whose kid home step reduce. Seven over again.",
+        "bio": "Seek painting inside matter must. Hit understand walk listen similar factor.\nGood property generation. However per during win. Office at word anyone deal."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
