@@ -1,0 +1,25 @@
+{
+    "name": "Leon Thompson",
+    "age": 97,
+    "address": {
+        "street": "Perry Stravenue",
+        "city": "Lake Christopherberg",
+        "state": "Louisiana",
+        "zip": "32828"
+    },
+    "contact": {
+        "phone": "336.453.9796x1518",
+        "servicePhone": "800876152"
+    },
+    "birthday": "1928-02-04",
+    "ip": "169.4.128.175",
+    "foo": "bar",
+    "profile": {
+        "about": "Need note middle fire price president article. Season compare artist nation ever chair drop. Off most again interest successful trial town.",
+        "bio": "Suddenly that network financial. She effect style suggest surface minute.\nCandidate receive free plan early politics. Song notice method. Mission over free green nearly five."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
